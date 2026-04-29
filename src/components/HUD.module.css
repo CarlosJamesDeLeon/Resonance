@@ -1,0 +1,118 @@
+.hud {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 24px 24px;
+  background: linear-gradient(to top, rgba(3,3,12,0.92) 0%, rgba(3,3,12,0) 100%);
+  pointer-events: none;
+}
+
+.activeBar {
+  display: flex;
+  gap: 6px;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.noteChip {
+  padding: 3px 10px;
+  background: rgba(140, 100, 255, 0.28);
+  border: 1px solid rgba(160, 120, 255, 0.5);
+  border-radius: 20px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #c8b8ff;
+  letter-spacing: 0.04em;
+  animation: chipPop 0.12s cubic-bezier(0.22, 1, 0.36, 1) both;
+  box-shadow: 0 0 10px rgba(140, 100, 255, 0.3);
+}
+
+@keyframes chipPop {
+  from { opacity: 0; transform: scale(0.7); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.placeholder {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  color: rgba(180, 160, 220, 0.25);
+  letter-spacing: 0.06em;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+.legendRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.legendLabel {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.68rem;
+  color: rgba(180, 160, 220, 0.35);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  width: 72px;
+  text-align: right;
+}
+
+.keys {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+.key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  font-family: 'Inter', monospace;
+  font-size: 0.62rem;
+  font-weight: 600;
+  color: rgba(220, 210, 240, 0.55);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 5px;
+  transition: all 0.08s ease;
+  text-transform: uppercase;
+}
+
+.keyBlack {
+  background: rgba(0, 0, 0, 0.4);
+  border-color: rgba(140, 110, 200, 0.2);
+  color: rgba(180, 160, 220, 0.45);
+}
+
+.keyActive {
+  background: rgba(140, 100, 255, 0.35) !important;
+  border-color: rgba(160, 120, 255, 0.7) !important;
+  color: #d8c8ff !important;
+  box-shadow: 0 0 8px rgba(140, 100, 255, 0.4);
+}
+
+.brand {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgba(160, 130, 220, 0.2);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
